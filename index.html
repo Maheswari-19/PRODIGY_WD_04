@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maheswari Kota | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="glass-header">
+    <div class="logo">MK</div>
+    <nav>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero-split">
+    <div class="hero-image">
+        <img src="profile.png" alt="Maheswari Kota">
+    </div>
+
+    <div class="hero-content">
+        <p class="badge">OPEN TO INTERNSHIPS & ENTRY-LEVEL ROLES</p>
+
+        <h1>Passionate about building impactful applications with strong fundamentals.”</h1>
+
+        <p>
+            B.Tech Computer Science student (2022–2026).
+            Strong foundation in Python, SQL and OOP.
+            Focused on building real-world applications
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+
+        <div class="tech-tags">
+            <span>Python</span>
+            <span>Machine Learning</span>
+            <span>HTML/CSS</span>
+            <span>SQL</span>
+        </div>
+
+        <div class="info-box">
+            <h3>Maheswari Kota</h3>
+            <p>Khammam, Telangana, India</p>
+            <p>maheswarikota1903@gmail.com</p>
+            <div class="links">
+                <a href="http://www.linkedin.com/in/maheswarikota"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Maheswari-19"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About</h2>
+    <p class="about-text">
+        B.Tech CSE student (2022–2026) with strong analytical mindset.
+        Experienced in Python, SQL, ML models and web development.
+        Passionate about building scalable real-world solutions.
+    </p>
+
+    <div class="stats">
+        <div class="stat">3 <span>Major Projects</span></div>
+        <div class="stat">2 <span>Internships</span></div>
+        <div class="stat">8.42 <span>CGPA</span></div>
+        <div class="stat">6+ <span>Certifications</span></div>
+    </div>
+</section>
+
+<section id="skills" class="section skills-section">
+    <h2>Technical Skills</h2>
+    <div class="skills-list">
+        <div>Programming — Python, Java (Basics)</div>
+        <div>Web Development — HTML, CSS</div>
+        <div>Database — SQL</div>
+        <div>Concepts — OOP, DBMS, Machine Learning</div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="project-stack">
+        <div class="project-item">
+            <h4>Osteoporosis Risk Prediction</h4>
+            <p>ML models using Logistic Regression, Random Forest and SVC.</p>
+        </div>
+
+        <div class="project-item">
+            <h4>Blog Application (Tkinter)</h4>
+            <p>Desktop CRUD system built using Python GUI.</p>
+        </div>
+
+        <div class="project-item">
+            <h4>E-Commerce Web App</h4>
+            <p>Responsive store with dynamic cart functionality.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section timeline">
+    <h2>Education</h2>
+
+    <div class="timeline-item">
+        <h4>B.Tech CSE</h4>
+        <p>MIST, Sathupally (2022-2026)</p>
+        <p>CGPA: 8.42</p>
+    </div>
+
+    <div class="timeline-item">
+        <h4>Intermediate (MPC)</h4>
+        <p>Sri Vani Junior College</p>
+    </div>
+
+    <div class="timeline-item">
+        <h4>SSC</h4>
+        <p>Mother Theresa Techno School</p>
+    </div>
+</section>
+
+<section id="contact" class="section contact-section">
+    <h2>Let's Connect</h2>
+    <p>Email: maheswarikota1903@gmail.com</p>
+    <p>Location: Telangana, India</p>
+</section>
+
+<script>
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".nav-link");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        if (scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
